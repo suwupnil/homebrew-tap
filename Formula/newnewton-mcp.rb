@@ -9,23 +9,23 @@ class NewnewtonMcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/suwupnil/newNewton/releases/download/v1.5.0/newnewton-mcp-v1.5.0-macos-arm64.tar.gz"
-      sha256 "d8d42a33509889d853690e65763cb86f967bc85e94c432cb59e37394ecfb727e" # macos-arm64
+      url "https://github.com/suwupnil/newNewton/releases/download/v1.5.1/newnewton-mcp-v1.5.1-macos-arm64.tar.gz"
+      sha256 "90c1110ac1585333a11790995568a2b610e72fa981f30acb99d0a96973667738" # macos-arm64
     end
     on_intel do
-      url "https://github.com/suwupnil/newNewton/releases/download/v1.5.0/newnewton-mcp-v1.5.0-macos-x86_64.tar.gz"
-      sha256 "49bf71c3a2f78403d60d3eaf211d4e4d4551082e9185deabd78ee81b06f3beb9" # macos-x86_64
+      url "https://github.com/suwupnil/newNewton/releases/download/v1.5.1/newnewton-mcp-v1.5.1-macos-x86_64.tar.gz"
+      sha256 "49621870f9287c9794972944b043660c1726c0cb34bada89952eb03b3f119ca9" # macos-x86_64
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/suwupnil/newNewton/releases/download/v1.5.0/newnewton-mcp-v1.5.0-linux-arm64.tar.gz"
-      sha256 "9814d721ef2d5e6c82b1beb53bfd13951ad7227aaf4ef4a5b7d0709c6104b916" # linux-arm64
+      url "https://github.com/suwupnil/newNewton/releases/download/v1.5.1/newnewton-mcp-v1.5.1-linux-arm64.tar.gz"
+      sha256 "1d5c14e5f363136183b9927922e6d2a81ce40f9eae596063ad50c740e2387477" # linux-arm64
     end
     on_intel do
-      url "https://github.com/suwupnil/newNewton/releases/download/v1.5.0/newnewton-mcp-v1.5.0-linux-x86_64.tar.gz"
-      sha256 "611caa5933af0161058b917879ab756d2411da329ccd7e0e14d14eedcf032d04" # linux-x86_64
+      url "https://github.com/suwupnil/newNewton/releases/download/v1.5.1/newnewton-mcp-v1.5.1-linux-x86_64.tar.gz"
+      sha256 "be1d7f126f6d2fb5f76a2b0d628ed577d7369aaa30c328560af350790a204ad2" # linux-x86_64
     end
   end
 
