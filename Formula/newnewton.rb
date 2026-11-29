@@ -10,22 +10,22 @@ class Newnewton < Formula
   on_macos do
     on_arm do
       url "https://github.com/suwupnil/newNewton/releases/download/v1.5.0/newnewton-mcp-v1.5.0-macos-arm64.tar.gz"
-      sha256 "PLACEHOLDER_MACOS_ARM64" # macos-arm64
+      sha256 "d8d42a33509889d853690e65763cb86f967bc85e94c432cb59e37394ecfb727e" # macos-arm64
     end
     on_intel do
       url "https://github.com/suwupnil/newNewton/releases/download/v1.5.0/newnewton-mcp-v1.5.0-macos-x86_64.tar.gz"
-      sha256 "PLACEHOLDER_MACOS_X86_64" # macos-x86_64
+      sha256 "49bf71c3a2f78403d60d3eaf211d4e4d4551082e9185deabd78ee81b06f3beb9" # macos-x86_64
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/suwupnil/newNewton/releases/download/v1.5.0/newnewton-mcp-v1.5.0-linux-arm64.tar.gz"
-      sha256 "PLACEHOLDER_LINUX_ARM64" # linux-arm64
+      sha256 "9814d721ef2d5e6c82b1beb53bfd13951ad7227aaf4ef4a5b7d0709c6104b916" # linux-arm64
     end
     on_intel do
       url "https://github.com/suwupnil/newNewton/releases/download/v1.5.0/newnewton-mcp-v1.5.0-linux-x86_64.tar.gz"
-      sha256 "PLACEHOLDER_LINUX_X86_64" # linux-x86_64
+      sha256 "611caa5933af0161058b917879ab756d2411da329ccd7e0e14d14eedcf032d04" # linux-x86_64
     end
   end
 
