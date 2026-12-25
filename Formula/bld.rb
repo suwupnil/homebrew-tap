@@ -1,7 +1,6 @@
 class Bld < Formula
   desc "Fast, minimal macOS archiver & Metal blood-tank treemap written in Blood"
   homepage "https://bldzip.web.app"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
